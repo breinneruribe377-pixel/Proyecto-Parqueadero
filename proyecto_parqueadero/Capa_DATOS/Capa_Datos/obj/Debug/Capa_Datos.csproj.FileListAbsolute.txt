@@ -1,0 +1,27 @@
+C:\Users\Alejandro Goez\OneDrive\Documentos\herraminetas2\proyecto_parqueadero\Capa_Datos\bin\Debug\Capa_Datos.dll
+C:\Users\Alejandro Goez\OneDrive\Documentos\herraminetas2\proyecto_parqueadero\Capa_Datos\bin\Debug\Capa_Datos.pdb
+C:\Users\Alejandro Goez\OneDrive\Documentos\herraminetas2\proyecto_parqueadero\Capa_Datos\bin\Debug\Capa_Entidad.dll
+C:\Users\Alejandro Goez\OneDrive\Documentos\herraminetas2\proyecto_parqueadero\Capa_Datos\bin\Debug\Capa_Entidad.pdb
+C:\Users\Alejandro Goez\OneDrive\Documentos\herraminetas2\proyecto_parqueadero\Capa_Datos\obj\Debug\Capa_Datos.csproj.AssemblyReference.cache
+C:\Users\Alejandro Goez\OneDrive\Documentos\herraminetas2\proyecto_parqueadero\Capa_Datos\obj\Debug\Capa_Datos.csproj.CoreCompileInputs.cache
+C:\Users\Alejandro Goez\OneDrive\Documentos\herraminetas2\proyecto_parqueadero\Capa_Datos\obj\Debug\Capa_Datos.csproj.Up2Date
+C:\Users\Alejandro Goez\OneDrive\Documentos\herraminetas2\proyecto_parqueadero\Capa_Datos\obj\Debug\Capa_Datos.dll
+C:\Users\Alejandro Goez\OneDrive\Documentos\herraminetas2\proyecto_parqueadero\Capa_Datos\obj\Debug\Capa_Datos.pdb
+C:\Users\Usuario\Documents\proyecto_parqueadero\proyecto_parqueadero\Capa_Datos\bin\Debug\Capa_Datos.dll
+C:\Users\Usuario\Documents\proyecto_parqueadero\proyecto_parqueadero\Capa_Datos\bin\Debug\Capa_Datos.pdb
+C:\Users\Usuario\Documents\proyecto_parqueadero\proyecto_parqueadero\Capa_Datos\bin\Debug\Capa_Entidad.dll
+C:\Users\Usuario\Documents\proyecto_parqueadero\proyecto_parqueadero\Capa_Datos\bin\Debug\Capa_Entidad.pdb
+C:\Users\Usuario\Documents\proyecto_parqueadero\proyecto_parqueadero\Capa_Datos\obj\Debug\Capa_Datos.csproj.AssemblyReference.cache
+C:\Users\Usuario\Documents\proyecto_parqueadero\proyecto_parqueadero\Capa_Datos\obj\Debug\Capa_Datos.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Documents\proyecto_parqueadero\proyecto_parqueadero\Capa_Datos\obj\Debug\Capa_Datos.csproj.Up2Date
+C:\Users\Usuario\Documents\proyecto_parqueadero\proyecto_parqueadero\Capa_Datos\obj\Debug\Capa_Datos.dll
+C:\Users\Usuario\Documents\proyecto_parqueadero\proyecto_parqueadero\Capa_Datos\obj\Debug\Capa_Datos.pdb
+C:\Users\Alejandro Goez\Downloads\proyecto_parqueadero-20250602T051225Z-1-001\proyecto_parqueadero\Capa_Datos\bin\Debug\Capa_Datos.dll
+C:\Users\Alejandro Goez\Downloads\proyecto_parqueadero-20250602T051225Z-1-001\proyecto_parqueadero\Capa_Datos\bin\Debug\Capa_Datos.pdb
+C:\Users\Alejandro Goez\Downloads\proyecto_parqueadero-20250602T051225Z-1-001\proyecto_parqueadero\Capa_Datos\bin\Debug\Capa_Entidad.dll
+C:\Users\Alejandro Goez\Downloads\proyecto_parqueadero-20250602T051225Z-1-001\proyecto_parqueadero\Capa_Datos\bin\Debug\Capa_Entidad.pdb
+C:\Users\Alejandro Goez\Downloads\proyecto_parqueadero-20250602T051225Z-1-001\proyecto_parqueadero\Capa_Datos\obj\Debug\Capa_Datos.csproj.AssemblyReference.cache
+C:\Users\Alejandro Goez\Downloads\proyecto_parqueadero-20250602T051225Z-1-001\proyecto_parqueadero\Capa_Datos\obj\Debug\Capa_Datos.csproj.CoreCompileInputs.cache
+C:\Users\Alejandro Goez\Downloads\proyecto_parqueadero-20250602T051225Z-1-001\proyecto_parqueadero\Capa_Datos\obj\Debug\Capa_Datos.csproj.Up2Date
+C:\Users\Alejandro Goez\Downloads\proyecto_parqueadero-20250602T051225Z-1-001\proyecto_parqueadero\Capa_Datos\obj\Debug\Capa_Datos.dll
+C:\Users\Alejandro Goez\Downloads\proyecto_parqueadero-20250602T051225Z-1-001\proyecto_parqueadero\Capa_Datos\obj\Debug\Capa_Datos.pdb

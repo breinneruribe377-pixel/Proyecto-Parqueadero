@@ -1,0 +1,36 @@
+C:\Users\Alejandro Goez\OneDrive\Documentos\herraminetas2\proyecto_parqueadero\Capa_Entidad\bin\Debug\Capa_Entidad.dll
+C:\Users\Alejandro Goez\OneDrive\Documentos\herraminetas2\proyecto_parqueadero\Capa_Entidad\bin\Debug\Capa_Entidad.pdb
+C:\Users\Alejandro Goez\OneDrive\Documentos\herraminetas2\proyecto_parqueadero\Capa_Entidad\obj\Debug\Capa_Entidad.csproj.AssemblyReference.cache
+C:\Users\Alejandro Goez\OneDrive\Documentos\herraminetas2\proyecto_parqueadero\Capa_Entidad\obj\Debug\Capa_Entidad.csproj.CoreCompileInputs.cache
+C:\Users\Alejandro Goez\OneDrive\Documentos\herraminetas2\proyecto_parqueadero\Capa_Entidad\obj\Debug\Capa_Entidad.dll
+C:\Users\Alejandro Goez\OneDrive\Documentos\herraminetas2\proyecto_parqueadero\Capa_Entidad\obj\Debug\Capa_Entidad.pdb
+C:\Users\Usuario\Documents\proyecto_parqueadero\proyecto_parqueadero\Capa_Entidad\bin\Debug\Capa_Entidad.dll
+C:\Users\Usuario\Documents\proyecto_parqueadero\proyecto_parqueadero\Capa_Entidad\bin\Debug\Capa_Entidad.pdb
+C:\Users\Usuario\Documents\proyecto_parqueadero\proyecto_parqueadero\Capa_Entidad\obj\Debug\Capa_Entidad.csproj.AssemblyReference.cache
+C:\Users\Usuario\Documents\proyecto_parqueadero\proyecto_parqueadero\Capa_Entidad\obj\Debug\Capa_Entidad.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Documents\proyecto_parqueadero\proyecto_parqueadero\Capa_Entidad\obj\Debug\Capa_Entidad.dll
+C:\Users\Usuario\Documents\proyecto_parqueadero\proyecto_parqueadero\Capa_Entidad\obj\Debug\Capa_Entidad.pdb
+C:\Users\Alejandro Goez\Downloads\proyecto_parqueadero-20250602T051225Z-1-001\proyecto_parqueadero\Capa_Entidad\bin\Debug\Capa_Entidad.dll
+C:\Users\Alejandro Goez\Downloads\proyecto_parqueadero-20250602T051225Z-1-001\proyecto_parqueadero\Capa_Entidad\bin\Debug\Capa_Entidad.pdb
+C:\Users\Alejandro Goez\Downloads\proyecto_parqueadero-20250602T051225Z-1-001\proyecto_parqueadero\Capa_Entidad\obj\Debug\Capa_Entidad.csproj.AssemblyReference.cache
+C:\Users\Alejandro Goez\Downloads\proyecto_parqueadero-20250602T051225Z-1-001\proyecto_parqueadero\Capa_Entidad\obj\Debug\Capa_Entidad.csproj.CoreCompileInputs.cache
+C:\Users\Alejandro Goez\Downloads\proyecto_parqueadero-20250602T051225Z-1-001\proyecto_parqueadero\Capa_Entidad\obj\Debug\Capa_Entidad.dll
+C:\Users\Alejandro Goez\Downloads\proyecto_parqueadero-20250602T051225Z-1-001\proyecto_parqueadero\Capa_Entidad\obj\Debug\Capa_Entidad.pdb
+C:\Users\alejo\Downloads\proyecto_parqueadero (3)\proyecto_parqueadero\Capa_Entidad\bin\Debug\Capa_Entidad.dll
+C:\Users\alejo\Downloads\proyecto_parqueadero (3)\proyecto_parqueadero\Capa_Entidad\bin\Debug\Capa_Entidad.pdb
+C:\Users\alejo\Downloads\proyecto_parqueadero (3)\proyecto_parqueadero\Capa_Entidad\obj\Debug\Capa_Entidad.csproj.AssemblyReference.cache
+C:\Users\alejo\Downloads\proyecto_parqueadero (3)\proyecto_parqueadero\Capa_Entidad\obj\Debug\Capa_Entidad.csproj.CoreCompileInputs.cache
+C:\Users\alejo\Downloads\proyecto_parqueadero (3)\proyecto_parqueadero\Capa_Entidad\obj\Debug\Capa_Entidad.dll
+C:\Users\alejo\Downloads\proyecto_parqueadero (3)\proyecto_parqueadero\Capa_Entidad\obj\Debug\Capa_Entidad.pdb
+C:\Users\alejo\Downloads\proyecto_parqueadero (2) (1)\proyecto_parqueadero (3)\proyecto_parqueadero\Capa_Entidad\bin\Debug\Capa_Entidad.dll
+C:\Users\alejo\Downloads\proyecto_parqueadero (2) (1)\proyecto_parqueadero (3)\proyecto_parqueadero\Capa_Entidad\bin\Debug\Capa_Entidad.pdb
+C:\Users\alejo\Downloads\proyecto_parqueadero (2) (1)\proyecto_parqueadero (3)\proyecto_parqueadero\Capa_Entidad\obj\Debug\Capa_Entidad.csproj.AssemblyReference.cache
+C:\Users\alejo\Downloads\proyecto_parqueadero (2) (1)\proyecto_parqueadero (3)\proyecto_parqueadero\Capa_Entidad\obj\Debug\Capa_Entidad.csproj.CoreCompileInputs.cache
+C:\Users\alejo\Downloads\proyecto_parqueadero (2) (1)\proyecto_parqueadero (3)\proyecto_parqueadero\Capa_Entidad\obj\Debug\Capa_Entidad.dll
+C:\Users\alejo\Downloads\proyecto_parqueadero (2) (1)\proyecto_parqueadero (3)\proyecto_parqueadero\Capa_Entidad\obj\Debug\Capa_Entidad.pdb
+C:\Users\Usuario\Documents\proyecto_parqueadero\Capa_Entidad\bin\Debug\Capa_Entidad.dll
+C:\Users\Usuario\Documents\proyecto_parqueadero\Capa_Entidad\bin\Debug\Capa_Entidad.pdb
+C:\Users\Usuario\Documents\proyecto_parqueadero\Capa_Entidad\obj\Debug\Capa_Entidad.csproj.AssemblyReference.cache
+C:\Users\Usuario\Documents\proyecto_parqueadero\Capa_Entidad\obj\Debug\Capa_Entidad.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Documents\proyecto_parqueadero\Capa_Entidad\obj\Debug\Capa_Entidad.dll
+C:\Users\Usuario\Documents\proyecto_parqueadero\Capa_Entidad\obj\Debug\Capa_Entidad.pdb

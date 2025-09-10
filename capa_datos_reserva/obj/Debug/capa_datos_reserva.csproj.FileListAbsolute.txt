@@ -1,0 +1,62 @@
+C:\Users\Alejandro Goez\OneDrive\Documentos\herraminetas2\proyecto_parqueadero\capa_datos_reserva\bin\Debug\capa_datos_reserva.dll
+C:\Users\Alejandro Goez\OneDrive\Documentos\herraminetas2\proyecto_parqueadero\capa_datos_reserva\bin\Debug\capa_datos_reserva.pdb
+C:\Users\Alejandro Goez\OneDrive\Documentos\herraminetas2\proyecto_parqueadero\capa_datos_reserva\bin\Debug\capa_entidad_reserva.dll
+C:\Users\Alejandro Goez\OneDrive\Documentos\herraminetas2\proyecto_parqueadero\capa_datos_reserva\bin\Debug\capa_entidad_reserva.pdb
+C:\Users\Alejandro Goez\OneDrive\Documentos\herraminetas2\proyecto_parqueadero\capa_datos_reserva\obj\Debug\capa_datos_reserva.csproj.AssemblyReference.cache
+C:\Users\Alejandro Goez\OneDrive\Documentos\herraminetas2\proyecto_parqueadero\capa_datos_reserva\obj\Debug\capa_datos_reserva.csproj.CoreCompileInputs.cache
+C:\Users\Alejandro Goez\OneDrive\Documentos\herraminetas2\proyecto_parqueadero\capa_datos_reserva\obj\Debug\capa_dat.426E9526.Up2Date
+C:\Users\Alejandro Goez\OneDrive\Documentos\herraminetas2\proyecto_parqueadero\capa_datos_reserva\obj\Debug\capa_datos_reserva.dll
+C:\Users\Alejandro Goez\OneDrive\Documentos\herraminetas2\proyecto_parqueadero\capa_datos_reserva\obj\Debug\capa_datos_reserva.pdb
+C:\Users\Usuario\Documents\proyecto_parqueadero\proyecto_parqueadero\capa_datos_reserva\bin\Debug\capa_datos_reserva.dll
+C:\Users\Usuario\Documents\proyecto_parqueadero\proyecto_parqueadero\capa_datos_reserva\bin\Debug\capa_datos_reserva.pdb
+C:\Users\Usuario\Documents\proyecto_parqueadero\proyecto_parqueadero\capa_datos_reserva\bin\Debug\capa_entidad_reserva.dll
+C:\Users\Usuario\Documents\proyecto_parqueadero\proyecto_parqueadero\capa_datos_reserva\bin\Debug\capa_entidad_reserva.pdb
+C:\Users\Usuario\Documents\proyecto_parqueadero\proyecto_parqueadero\capa_datos_reserva\obj\Debug\capa_datos_reserva.csproj.AssemblyReference.cache
+C:\Users\Usuario\Documents\proyecto_parqueadero\proyecto_parqueadero\capa_datos_reserva\obj\Debug\capa_datos_reserva.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Documents\proyecto_parqueadero\proyecto_parqueadero\capa_datos_reserva\obj\Debug\capa_dat.426E9526.Up2Date
+C:\Users\Usuario\Documents\proyecto_parqueadero\proyecto_parqueadero\capa_datos_reserva\obj\Debug\capa_datos_reserva.dll
+C:\Users\Usuario\Documents\proyecto_parqueadero\proyecto_parqueadero\capa_datos_reserva\obj\Debug\capa_datos_reserva.pdb
+C:\Users\Alejandro Goez\Downloads\proyecto_parqueadero-20250602T051225Z-1-001\proyecto_parqueadero\capa_datos_reserva\bin\Debug\capa_datos_reserva.dll
+C:\Users\Alejandro Goez\Downloads\proyecto_parqueadero-20250602T051225Z-1-001\proyecto_parqueadero\capa_datos_reserva\bin\Debug\capa_datos_reserva.pdb
+C:\Users\Alejandro Goez\Downloads\proyecto_parqueadero-20250602T051225Z-1-001\proyecto_parqueadero\capa_datos_reserva\bin\Debug\capa_entidad_reserva.dll
+C:\Users\Alejandro Goez\Downloads\proyecto_parqueadero-20250602T051225Z-1-001\proyecto_parqueadero\capa_datos_reserva\bin\Debug\capa_entidad_reserva.pdb
+C:\Users\Alejandro Goez\Downloads\proyecto_parqueadero-20250602T051225Z-1-001\proyecto_parqueadero\capa_datos_reserva\obj\Debug\capa_datos_reserva.csproj.AssemblyReference.cache
+C:\Users\Alejandro Goez\Downloads\proyecto_parqueadero-20250602T051225Z-1-001\proyecto_parqueadero\capa_datos_reserva\obj\Debug\capa_datos_reserva.csproj.CoreCompileInputs.cache
+C:\Users\Alejandro Goez\Downloads\proyecto_parqueadero-20250602T051225Z-1-001\proyecto_parqueadero\capa_datos_reserva\obj\Debug\capa_dat.426E9526.Up2Date
+C:\Users\Alejandro Goez\Downloads\proyecto_parqueadero-20250602T051225Z-1-001\proyecto_parqueadero\capa_datos_reserva\obj\Debug\capa_datos_reserva.dll
+C:\Users\Alejandro Goez\Downloads\proyecto_parqueadero-20250602T051225Z-1-001\proyecto_parqueadero\capa_datos_reserva\obj\Debug\capa_datos_reserva.pdb
+C:\Users\alejo\Downloads\proyecto_parqueadero (3)\proyecto_parqueadero\capa_datos_reserva\bin\Debug\capa_datos_reserva.dll
+C:\Users\alejo\Downloads\proyecto_parqueadero (3)\proyecto_parqueadero\capa_datos_reserva\bin\Debug\capa_datos_reserva.pdb
+C:\Users\alejo\Downloads\proyecto_parqueadero (3)\proyecto_parqueadero\capa_datos_reserva\bin\Debug\capa_entidad_reserva.dll
+C:\Users\alejo\Downloads\proyecto_parqueadero (3)\proyecto_parqueadero\capa_datos_reserva\bin\Debug\capa_entidad_reserva.pdb
+C:\Users\alejo\Downloads\proyecto_parqueadero (3)\proyecto_parqueadero\capa_datos_reserva\obj\Debug\capa_datos_reserva.csproj.AssemblyReference.cache
+C:\Users\alejo\Downloads\proyecto_parqueadero (3)\proyecto_parqueadero\capa_datos_reserva\obj\Debug\capa_datos_reserva.csproj.CoreCompileInputs.cache
+C:\Users\alejo\Downloads\proyecto_parqueadero (3)\proyecto_parqueadero\capa_datos_reserva\obj\Debug\capa_dat.426E9526.Up2Date
+C:\Users\alejo\Downloads\proyecto_parqueadero (3)\proyecto_parqueadero\capa_datos_reserva\obj\Debug\capa_datos_reserva.dll
+C:\Users\alejo\Downloads\proyecto_parqueadero (3)\proyecto_parqueadero\capa_datos_reserva\obj\Debug\capa_datos_reserva.pdb
+C:\Users\alejo\Downloads\proyecto_parqueadero (2) (1)\proyecto_parqueadero (3)\proyecto_parqueadero\capa_datos_reserva\bin\Debug\capa_datos_reserva.dll
+C:\Users\alejo\Downloads\proyecto_parqueadero (2) (1)\proyecto_parqueadero (3)\proyecto_parqueadero\capa_datos_reserva\bin\Debug\capa_datos_reserva.pdb
+C:\Users\alejo\Downloads\proyecto_parqueadero (2) (1)\proyecto_parqueadero (3)\proyecto_parqueadero\capa_datos_reserva\bin\Debug\capa_entidad_reserva.dll
+C:\Users\alejo\Downloads\proyecto_parqueadero (2) (1)\proyecto_parqueadero (3)\proyecto_parqueadero\capa_datos_reserva\bin\Debug\capa_entidad_reserva.pdb
+C:\Users\alejo\Downloads\proyecto_parqueadero (2) (1)\proyecto_parqueadero (3)\proyecto_parqueadero\capa_datos_reserva\obj\Debug\capa_datos_reserva.csproj.AssemblyReference.cache
+C:\Users\alejo\Downloads\proyecto_parqueadero (2) (1)\proyecto_parqueadero (3)\proyecto_parqueadero\capa_datos_reserva\obj\Debug\capa_datos_reserva.csproj.CoreCompileInputs.cache
+C:\Users\alejo\Downloads\proyecto_parqueadero (2) (1)\proyecto_parqueadero (3)\proyecto_parqueadero\capa_datos_reserva\obj\Debug\capa_dat.426E9526.Up2Date
+C:\Users\alejo\Downloads\proyecto_parqueadero (2) (1)\proyecto_parqueadero (3)\proyecto_parqueadero\capa_datos_reserva\obj\Debug\capa_datos_reserva.dll
+C:\Users\alejo\Downloads\proyecto_parqueadero (2) (1)\proyecto_parqueadero (3)\proyecto_parqueadero\capa_datos_reserva\obj\Debug\capa_datos_reserva.pdb
+C:\Users\alejo\Downloads\proyecto_parqueadero (2) (1)\proyecto_parqueadero (3)\proyecto_parqueadero\capa_datos_reserva\bin\Debug\Capa_Datos.dll
+C:\Users\alejo\Downloads\proyecto_parqueadero (2) (1)\proyecto_parqueadero (3)\proyecto_parqueadero\capa_datos_reserva\bin\Debug\Capa_Entidad.dll
+C:\Users\alejo\Downloads\proyecto_parqueadero (2) (1)\proyecto_parqueadero (3)\proyecto_parqueadero\capa_datos_reserva\bin\Debug\Capa_Datos.pdb
+C:\Users\alejo\Downloads\proyecto_parqueadero (2) (1)\proyecto_parqueadero (3)\proyecto_parqueadero\capa_datos_reserva\bin\Debug\Capa_Entidad.pdb
+C:\Users\Usuario\Documents\proyecto_parqueadero\capa_datos_reserva\bin\Debug\capa_datos_reserva.dll
+C:\Users\Usuario\Documents\proyecto_parqueadero\capa_datos_reserva\bin\Debug\capa_datos_reserva.pdb
+C:\Users\Usuario\Documents\proyecto_parqueadero\capa_datos_reserva\bin\Debug\Capa_Datos.dll
+C:\Users\Usuario\Documents\proyecto_parqueadero\capa_datos_reserva\bin\Debug\capa_entidad_reserva.dll
+C:\Users\Usuario\Documents\proyecto_parqueadero\capa_datos_reserva\bin\Debug\Capa_Entidad.dll
+C:\Users\Usuario\Documents\proyecto_parqueadero\capa_datos_reserva\bin\Debug\Capa_Datos.pdb
+C:\Users\Usuario\Documents\proyecto_parqueadero\capa_datos_reserva\bin\Debug\capa_entidad_reserva.pdb
+C:\Users\Usuario\Documents\proyecto_parqueadero\capa_datos_reserva\bin\Debug\Capa_Entidad.pdb
+C:\Users\Usuario\Documents\proyecto_parqueadero\capa_datos_reserva\obj\Debug\capa_datos_reserva.csproj.AssemblyReference.cache
+C:\Users\Usuario\Documents\proyecto_parqueadero\capa_datos_reserva\obj\Debug\capa_datos_reserva.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Documents\proyecto_parqueadero\capa_datos_reserva\obj\Debug\capa_dat.426E9526.Up2Date
+C:\Users\Usuario\Documents\proyecto_parqueadero\capa_datos_reserva\obj\Debug\capa_datos_reserva.dll
+C:\Users\Usuario\Documents\proyecto_parqueadero\capa_datos_reserva\obj\Debug\capa_datos_reserva.pdb

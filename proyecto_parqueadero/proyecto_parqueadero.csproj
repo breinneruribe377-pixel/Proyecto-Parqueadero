@@ -1,0 +1,226 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{F965468D-3B22-4551-B8FC-8118D34DC955}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>proyecto_parqueadero</RootNamespace>
+    <AssemblyName>proyecto_parqueadero</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Fmr_espacio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Fmr_espacio.Designer.cs">
+      <DependentUpon>Fmr_espacio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_cliente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_cliente.Designer.cs">
+      <DependentUpon>Frm_cliente.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_reserva.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_reserva.Designer.cs">
+      <DependentUpon>Frm_reserva.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_vihuculos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_vihuculos.Designer.cs">
+      <DependentUpon>Frm_vihuculos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="login.Designer.cs">
+      <DependentUpon>login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SesionUsuario.cs" />
+    <EmbeddedResource Include="Fmr_espacio.resx">
+      <DependentUpon>Fmr_espacio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_cliente.resx">
+      <DependentUpon>Frm_cliente.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_reserva.resx">
+      <DependentUpon>Frm_reserva.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_vihuculos.resx">
+      <DependentUpon>Frm_vihuculos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="login.resx">
+      <DependentUpon>login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cliente.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\nueva-cliente.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\nueva-cliente1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cliente2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\coche.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\parking.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\reserva.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\menu.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Capa_Datos\Capa_Datos.csproj">
+      <Project>{7648a9e6-f2ab-46be-8f37-8f96d0406b78}</Project>
+      <Name>Capa_Datos</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\capa_datos_espacio\capa_datos_espacio.csproj">
+      <Project>{ce9e962e-cb7f-45d5-8b0e-bbcf7f169990}</Project>
+      <Name>capa_datos_espacio</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\capa_datos_reserva\capa_datos_reserva.csproj">
+      <Project>{09a7f1f6-2cb3-45a0-aec1-597fda5f26da}</Project>
+      <Name>capa_datos_reserva</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\capa_datos_Vehiculo\capa_datos_Vehiculo.csproj">
+      <Project>{dbb504f7-dc11-4859-b74d-249719f0f683}</Project>
+      <Name>capa_datos_Vehiculo</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Capa_Entidad\Capa_Entidad.csproj">
+      <Project>{03253200-42a0-4579-a5f8-7282ff60f658}</Project>
+      <Name>Capa_Entidad</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\capa_entidad_espacio\capa_entidad_espacio.csproj">
+      <Project>{4b44d978-0858-479f-937e-f0fe12bfde31}</Project>
+      <Name>capa_entidad_espacio</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\capa_entidad_reserva\capa_entidad_reserva.csproj">
+      <Project>{449d88dd-087f-4f7a-b4a1-1c12f529d743}</Project>
+      <Name>capa_entidad_reserva</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\capa_entidad_vehiculo\capa_entidad_vehiculo.csproj">
+      <Project>{d23346e9-8df8-443b-bc4d-1925c87a615a}</Project>
+      <Name>capa_entidad_vehiculo</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Capa_Negocio\Capa_Negocio.csproj">
+      <Project>{123c569f-436a-470c-a57a-208350af08c6}</Project>
+      <Name>Capa_Negocio</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\capa_negocio_espacio\capa_negocio_espacio.csproj">
+      <Project>{b06a16b7-674d-44ff-af68-db2b5bf7fffe}</Project>
+      <Name>capa_negocio_espacio</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\capa_negocio_reserva\capa_negocio_reserva.csproj">
+      <Project>{4e89222b-554a-4824-bd1c-a0ada6943689}</Project>
+      <Name>capa_negocio_reserva</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\capa_Negocio_vehiculo\capa_Negocio_vehiculo.csproj">
+      <Project>{7a240616-c51a-4595-b579-7034bbdfb4cd}</Project>
+      <Name>capa_Negocio_vehiculo</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\25706.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\istockphoto-1400891277-612x612.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\usertealhome_93359.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Delete-80_icon-icons.com_57340.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\round-account-button-with-user-inside_icon-icons.com_72596.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ic_local_car_wash_128_28465.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\garage_car_4484.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

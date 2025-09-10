@@ -1,0 +1,30 @@
+C:\Users\Alejandro Goez\OneDrive\Documentos\herraminetas2\proyecto_parqueadero\capa_entidad_vehiculo\bin\Debug\capa_entidad_vehiculo.dll
+C:\Users\Alejandro Goez\OneDrive\Documentos\herraminetas2\proyecto_parqueadero\capa_entidad_vehiculo\bin\Debug\capa_entidad_vehiculo.pdb
+C:\Users\Alejandro Goez\OneDrive\Documentos\herraminetas2\proyecto_parqueadero\capa_entidad_vehiculo\obj\Debug\capa_entidad_vehiculo.csproj.AssemblyReference.cache
+C:\Users\Alejandro Goez\OneDrive\Documentos\herraminetas2\proyecto_parqueadero\capa_entidad_vehiculo\obj\Debug\capa_entidad_vehiculo.csproj.CoreCompileInputs.cache
+C:\Users\Alejandro Goez\OneDrive\Documentos\herraminetas2\proyecto_parqueadero\capa_entidad_vehiculo\obj\Debug\capa_entidad_vehiculo.dll
+C:\Users\Alejandro Goez\OneDrive\Documentos\herraminetas2\proyecto_parqueadero\capa_entidad_vehiculo\obj\Debug\capa_entidad_vehiculo.pdb
+C:\Users\Usuario\Documents\proyecto_parqueadero\proyecto_parqueadero\capa_entidad_vehiculo\bin\Debug\capa_entidad_vehiculo.dll
+C:\Users\Usuario\Documents\proyecto_parqueadero\proyecto_parqueadero\capa_entidad_vehiculo\bin\Debug\capa_entidad_vehiculo.pdb
+C:\Users\Usuario\Documents\proyecto_parqueadero\proyecto_parqueadero\capa_entidad_vehiculo\obj\Debug\capa_entidad_vehiculo.csproj.AssemblyReference.cache
+C:\Users\Usuario\Documents\proyecto_parqueadero\proyecto_parqueadero\capa_entidad_vehiculo\obj\Debug\capa_entidad_vehiculo.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Documents\proyecto_parqueadero\proyecto_parqueadero\capa_entidad_vehiculo\obj\Debug\capa_entidad_vehiculo.dll
+C:\Users\Usuario\Documents\proyecto_parqueadero\proyecto_parqueadero\capa_entidad_vehiculo\obj\Debug\capa_entidad_vehiculo.pdb
+C:\Users\alejo\Downloads\proyecto_parqueadero (3)\proyecto_parqueadero\capa_entidad_vehiculo\bin\Debug\capa_entidad_vehiculo.dll
+C:\Users\alejo\Downloads\proyecto_parqueadero (3)\proyecto_parqueadero\capa_entidad_vehiculo\bin\Debug\capa_entidad_vehiculo.pdb
+C:\Users\alejo\Downloads\proyecto_parqueadero (3)\proyecto_parqueadero\capa_entidad_vehiculo\obj\Debug\capa_entidad_vehiculo.csproj.AssemblyReference.cache
+C:\Users\alejo\Downloads\proyecto_parqueadero (3)\proyecto_parqueadero\capa_entidad_vehiculo\obj\Debug\capa_entidad_vehiculo.csproj.CoreCompileInputs.cache
+C:\Users\alejo\Downloads\proyecto_parqueadero (3)\proyecto_parqueadero\capa_entidad_vehiculo\obj\Debug\capa_entidad_vehiculo.dll
+C:\Users\alejo\Downloads\proyecto_parqueadero (3)\proyecto_parqueadero\capa_entidad_vehiculo\obj\Debug\capa_entidad_vehiculo.pdb
+C:\Users\alejo\Downloads\proyecto_parqueadero (2) (1)\proyecto_parqueadero (3)\proyecto_parqueadero\capa_entidad_vehiculo\bin\Debug\capa_entidad_vehiculo.dll
+C:\Users\alejo\Downloads\proyecto_parqueadero (2) (1)\proyecto_parqueadero (3)\proyecto_parqueadero\capa_entidad_vehiculo\bin\Debug\capa_entidad_vehiculo.pdb
+C:\Users\alejo\Downloads\proyecto_parqueadero (2) (1)\proyecto_parqueadero (3)\proyecto_parqueadero\capa_entidad_vehiculo\obj\Debug\capa_entidad_vehiculo.csproj.AssemblyReference.cache
+C:\Users\alejo\Downloads\proyecto_parqueadero (2) (1)\proyecto_parqueadero (3)\proyecto_parqueadero\capa_entidad_vehiculo\obj\Debug\capa_entidad_vehiculo.csproj.CoreCompileInputs.cache
+C:\Users\alejo\Downloads\proyecto_parqueadero (2) (1)\proyecto_parqueadero (3)\proyecto_parqueadero\capa_entidad_vehiculo\obj\Debug\capa_entidad_vehiculo.dll
+C:\Users\alejo\Downloads\proyecto_parqueadero (2) (1)\proyecto_parqueadero (3)\proyecto_parqueadero\capa_entidad_vehiculo\obj\Debug\capa_entidad_vehiculo.pdb
+C:\Users\Usuario\Documents\proyecto_parqueadero\capa_entidad_vehiculo\bin\Debug\capa_entidad_vehiculo.dll
+C:\Users\Usuario\Documents\proyecto_parqueadero\capa_entidad_vehiculo\bin\Debug\capa_entidad_vehiculo.pdb
+C:\Users\Usuario\Documents\proyecto_parqueadero\capa_entidad_vehiculo\obj\Debug\capa_entidad_vehiculo.csproj.AssemblyReference.cache
+C:\Users\Usuario\Documents\proyecto_parqueadero\capa_entidad_vehiculo\obj\Debug\capa_entidad_vehiculo.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Documents\proyecto_parqueadero\capa_entidad_vehiculo\obj\Debug\capa_entidad_vehiculo.dll
+C:\Users\Usuario\Documents\proyecto_parqueadero\capa_entidad_vehiculo\obj\Debug\capa_entidad_vehiculo.pdb
